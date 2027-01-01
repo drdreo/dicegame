@@ -25,10 +25,14 @@
         justify-content: center;
         margin-bottom: 1rem;
 
+        h1 {
+            margin: 0;
+        }
+
         .logo {
-            height: 50px;
-            wikdth: 50px;
-            margin-right: 1rem;
+            display: block;
+            width: 220px;
+            aspect-ratio: 558 / 246;
         }
     }
 }
